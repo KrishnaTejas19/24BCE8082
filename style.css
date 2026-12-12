@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f9d8d0;
+}
+
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.signup-form {
+    width: 650px;
+    background-color: #ffffff;
+    border: 8px solid #53717d;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.form-header {
+    background-color: #eff0f1;
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #d6d8da;
+}
+
+.form-header h2 {
+    color: #5c5e60;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.form-body {
+    padding: 20px 30px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group > label {
+    display: block;
+    color: #1bba93;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d6d6d6;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #444444;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1bba93;
+}
+
+input::placeholder {
+    color: #b5b5b5;
+}
+
+.inline-options {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 5px;
+    font-size: 13px;
+    color: #555555;
+}
+
+.inline-options label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.range-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 4px;
+}
+
+input[type="range"] {
+    flex: 1;
+    cursor: pointer;
+}
+
+.range-badge {
+    background-color: #1bba93;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+input[type="file"] {
+    font-size: 12px;
+    color: #555555;
+    padding-top: 3px;
+}
+
+.form-footer {
+    background-color: #eff0f1;
+    padding: 12px 30px;
+    text-align: right;
+    border-top: 1px solid #d6d8da;
+}
+
+.btn-create {
+    background-color: #1bba93;
+    color: #ffffff;
+    border: none;
+    padding: 9px 26px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-create:hover {
+    background-color: #169c7b;
+}
